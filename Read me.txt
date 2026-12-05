@@ -1,0 +1,7 @@
+Open index.html to present. Keep all folders beside it.
+
+Replace files in figma-screens/ to update the prototypes.
+The extra slide photos are in assets/behind-the-scenes/.
+Other scene illustrations are in assets/scene1/ through assets/scene6/.
+Use the same filenames and image dimensions when replacing assets to preserve placement.
+Edit visible text and scene settings in index.html.
